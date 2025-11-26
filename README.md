@@ -1,1 +1,1 @@
-# Figma-widget-Fix-my-icons
+# Figma-plugin-Fix-my-icons
